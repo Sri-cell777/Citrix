@@ -1,0 +1,12 @@
+name: Hello Team Demo
+
+on:
+  push:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Display Message
+      run: echo "Hello Team, GitHub Actions executed successfully!"
